@@ -1,0 +1,15 @@
+{
+    "version": "0.6.10",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bladysh/exprompt/releases/download/v0.6.10/exprompt_0.6.10_windows_amd64.zip",
+            "bin": [
+                "exprompt.exe"
+            ],
+            "hash": "3402ce87f66f650c367e8588f4a5f4854201551e8baf4935a904c9869db5e118"
+        }
+    },
+    "homepage": "https://github.com/bladysh/exprompt",
+    "license": "MIT",
+    "description": "Free, open-source CLI prompt compressor for LLMs."
+}
